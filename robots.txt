@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://yourdomain.com/sitemap.xml
+Sitemap: https://invoicestudio.mdriyaz.dpdns.org/sitemap.xml
