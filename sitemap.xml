@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://yourdomain.com/</loc></url>
-  <url><loc>https://yourdomain.com/privacy.html</loc></url>
-  <url><loc>https://yourdomain.com/guides/gst-tax-invoice-format.html</loc></url>
-  <url><loc>https://yourdomain.com/guides/tax-invoice-vs-proforma.html</loc></url>
-  <url><loc>https://yourdomain.com/guides/delivery-challan-guide.html</loc></url>
+  <url><loc>https://invoicestudio.mdriyaz.dpdns.org/</loc></url>
+  <url><loc>https://invoicestudio.mdriyaz.dpdns.org/privacy.html</loc></url>
+  <url><loc>https://invoicestudio.mdriyaz.dpdns.org/guides/gst-tax-invoice-format.html</loc></url>
+  <url><loc>https://invoicestudio.mdriyaz.dpdns.org/guides/tax-invoice-vs-proforma.html</loc></url>
+  <url><loc>https://invoicestudio.mdriyaz.dpdns.org/guides/delivery-challan-guide.html</loc></url>
 </urlset>
